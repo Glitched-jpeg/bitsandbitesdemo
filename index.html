@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Bits & Bites is an Indian fast dining restaurant in the Netherlands."
+    >
+    <title>Bits & Bites | Indian fast dining in the Netherlands</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,650;9..144,800&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#menu">Skip to menu</a>
+
+    <header class="site-header" data-header>
+      <nav class="nav-shell" aria-label="Primary navigation">
+        <a class="brand" href="#home" aria-label="Bits & Bites home">
+          <img src="https://www.bits-and-bites.nl/assets/img/logo-scrollHeader.svg" alt="" width="59" height="38">
+          <span>Bits &amp; Bites</span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false">
+          <span class="nav-toggle-line"></span>
+          <span class="nav-toggle-line"></span>
+          <span class="nav-toggle-line"></span>
+          <span class="sr-only">Open menu</span>
+        </button>
+
+        <div class="nav-panel" id="primary-navigation">
+          <a href="#menu">Menu</a>
+          <a href="#reserve">Reserve</a>
+          <a href="#catering">Catering</a>
+          <a href="#private-dining">Private dining</a>
+          <a href="#locations">Locations</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <a class="button button-nav" href="#reserve">Reserve</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <img
+          class="hero-image"
+          src="https://www.bits-and-bites.nl/assets/img/menuPage-banner.png"
+          alt="A fresh Indian dish served with herbs and spices"
+        >
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Indian fast dining in the Netherlands</p>
+          <h1 id="hero-title">Bold Indian bites, served fast.</h1>
+          <p class="hero-copy">
+            Fresh dosas, biryanis, chaat, curries, snacks, and drinks for quick lunches,
+            easy dinners, group tables, and catered events.
+          </p>
+          <div class="hero-actions" aria-label="Primary actions">
+            <a class="button button-primary" href="#menu">View menu</a>
+            <a class="button button-ghost" href="#reserve">Reserve a table</a>
+          </div>
+          <dl class="hero-facts" aria-label="Restaurant facts">
+            <div>
+              <dt>Open daily</dt>
+              <dd>12:00 - 22:00</dd>
+            </div>
+            <div>
+              <dt>Branches</dt>
+              <dd>Almere, Amstelveen, Leidschendam</dd>
+            </div>
+            <div>
+              <dt>Events</dt>
+              <dd>Catering and private dining</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="quick-rail" aria-label="Signature quick bites">
+        <div class="quick-rail-label">
+          <span>Quick bite rail</span>
+          <strong>Go straight to what people come back for.</strong>
+        </div>
+        <a class="quick-chip" href="#menu" data-jump-category="Biryani & Rice">
+          <img src="https://www.bits-and-bites.nl/assets/img/ourSignature-biryani.png" alt="">
+          <span>Biryani bowls</span>
+        </a>
+        <a class="quick-chip" href="#menu" data-jump-category="South Indian">
+          <img src="https://www.bits-and-bites.nl/assets/img/ourSignature-dosa.png" alt="">
+          <span>Fresh dosa</span>
+        </a>
+        <a class="quick-chip" href="#menu" data-jump-category="Chaat & Street Food">
+          <img src="https://de34ejuyb01ct.cloudfront.net/products/a2d34eab42ae742ad2d882b130f9063b.webp" alt="">
+          <span>Street chaat</span>
+        </a>
+        <a class="quick-chip" href="#menu" data-jump-category="Main Course">
+          <img src="https://www.bits-and-bites.nl/assets/img/ourSignature-dalbati.png" alt="">
+          <span>Dal batti</span>
+        </a>
+      </section>
+
+      <section class="section section-split" aria-labelledby="about-title">
+        <div class="section-copy">
+          <p class="eyebrow">Fast, fresh, familiar</p>
+          <h2 id="about-title">A sharper home for a modern Indian fast-dining brand.</h2>
+          <p>
+            Bits &amp; Bites works best when the site behaves like the restaurant:
+            quick to understand, rich in choice, and built around food people can scan
+            before they walk in.
+          </p>
+        </div>
+        <div class="promise-grid" aria-label="Restaurant promises">
+          <article>
+            <span>01</span>
+            <h3>Ready in minutes</h3>
+            <p>Menu-first navigation with the dishes, prices, and dietary signals visible early.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Branch-aware</h3>
+            <p>Reservations and contact points make the three locations easy to choose.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Event-ready</h3>
+            <p>Catering and private dining get their own clear inquiry paths.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section menu-section" id="menu" aria-labelledby="menu-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Menu</p>
+            <h2 id="menu-title">Scan by craving, spice, or diet.</h2>
+          </div>
+          <p>
+            Explore fast lunches, street-food snacks, South Indian staples, rich curries,
+            biryani bowls, sweets, and drinks.
+          </p>
+        </div>
+
+        <div class="menu-tools" aria-label="Menu tools">
+          <label class="search-field">
+            <span>Search menu</span>
+            <input id="menuSearch" type="search" autocomplete="off" placeholder="Search biryani, dosa, soup...">
+          </label>
+
+          <div class="segmented-control" aria-label="Food or drinks">
+            <button class="segmented-button active" type="button" data-kind="all">All</button>
+            <button class="segmented-button" type="button" data-kind="food">Food</button>
+            <button class="segmented-button" type="button" data-kind="drinks">Drinks</button>
+          </div>
+        </div>
+
+        <div class="category-strip" id="categoryStrip" aria-label="Menu categories"></div>
+
+        <div class="menu-status" aria-live="polite">
+          <span id="menuCount">0 dishes</span>
+          <button class="text-button" type="button" id="clearFilters">Clear filters</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid"></div>
+      </section>
+
+      <section class="section reservation-section" id="reserve" aria-labelledby="reserve-title">
+        <div class="reservation-copy">
+          <p class="eyebrow">Reservations</p>
+          <h2 id="reserve-title">Choose a branch and we will hold the table.</h2>
+          <p>
+            Tell us where, when, how many, and who to confirm with.
+          </p>
+          <ul class="check-list">
+            <li>Daily service from 12:00 to 22:00</li>
+            <li>Lunch, dinner, and casual group tables</li>
+            <li>Contact details collected before you arrive</li>
+          </ul>
+        </div>
+
+        <form class="form-panel" id="reservationForm">
+          <div class="form-success" id="reservationSuccess" hidden>
+            Reservation request received. We will confirm by email.
+          </div>
+          <label>
+            Branch
+            <select name="branch" required>
+              <option>Almere</option>
+              <option>Amstelveen</option>
+              <option>Leidschendam</option>
+            </select>
+          </label>
+          <div class="form-row">
+            <label>
+              Date
+              <input name="date" type="date" required>
+            </label>
+            <label>
+              Time
+              <select name="time" required>
+                <option>12:00</option>
+                <option>13:30</option>
+                <option>18:00</option>
+                <option>19:30</option>
+                <option>21:00</option>
+              </select>
+            </label>
+          </div>
+          <label>
+            Party size
+            <input name="party" type="number" min="1" max="24" value="2" required>
+          </label>
+          <label>
+            Name
+            <input name="name" type="text" autocomplete="name" placeholder="Your name" required>
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          </label>
+          <button class="button button-primary button-full" type="submit">Request reservation</button>
+        </form>
+      </section>
+
+      <section class="section event-section" id="catering" aria-labelledby="catering-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Catering</p>
+            <h2 id="catering-title">Indian food for office lunches, parties, and family events.</h2>
+          </div>
+          <p>
+            Catering needs less generic selling and more clarity: event size, date,
+            service style, and contact details.
+          </p>
+        </div>
+
+        <div class="event-grid">
+          <article class="event-card">
+            <img src="https://www.bits-and-bites.nl/assets/img/foodPackage1.png" alt="Indian food package">
+            <h3>Snack tables</h3>
+            <p>Chaat, pakora, breads, sauces, and drinks for quick social events.</p>
+          </article>
+          <article class="event-card">
+            <img src="https://www.bits-and-bites.nl/assets/img/food.jpg" alt="Indian dishes served as a meal">
+            <h3>Meal packages</h3>
+            <p>Biryani, curries, rice, breads, raita, and dessert for full meals.</p>
+          </article>
+          <article class="event-card">
+            <img src="https://www.bits-and-bites.nl/assets/img/drinks.jpg" alt="Cold drinks at Bits & Bites">
+            <h3>Drinks and add-ons</h3>
+            <p>Lassi, masala chai, soft drinks, and extra sides for complete service.</p>
+          </article>
+        </div>
+
+        <form class="inquiry-form" id="cateringForm">
+          <div class="form-success" id="cateringSuccess" hidden>
+            Catering inquiry received. We will follow up with menu options.
+          </div>
+          <label>
+            Event type
+            <select name="event" required>
+              <option>Office lunch</option>
+              <option>Birthday or family party</option>
+              <option>Wedding or reception</option>
+              <option>Community event</option>
+            </select>
+          </label>
+          <label>
+            Guests
+            <input name="guests" type="number" min="10" max="500" value="40" required>
+          </label>
+          <label>
+            Event date
+            <input name="eventDate" type="date" required>
+          </label>
+          <label>
+            Email
+            <input name="eventEmail" type="email" placeholder="you@example.com" required>
+          </label>
+          <button class="button button-dark" type="submit">Request quote</button>
+        </form>
+      </section>
+
+      <section class="section private-section" id="private-dining" aria-labelledby="private-title">
+        <img
+          class="private-image"
+          src="https://www.bits-and-bites.nl/assets/img/our-story-2.png"
+          alt="A Bits & Bites restaurant table setting"
+        >
+        <div class="private-copy">
+          <p class="eyebrow">Private dining</p>
+          <h2 id="private-title">A small private table flow instead of a buried contact form.</h2>
+          <p>
+            Private dining is an in-restaurant experience for teams, families,
+            birthdays, and celebrations.
+          </p>
+          <div class="private-actions">
+            <a class="button button-primary" href="#reserve">Reserve a private table</a>
+            <a class="button button-outline" href="#contact">Ask a question</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section locations-section" id="locations" aria-labelledby="locations-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Locations</p>
+            <h2 id="locations-title">Pick your nearest Bits &amp; Bites.</h2>
+          </div>
+          <p>Each branch card gives the actions people need before they visit.</p>
+        </div>
+
+        <div class="location-grid">
+          <article class="location-card">
+            <h3>Almere</h3>
+            <p>City-center Indian fast dining for lunch, dinner, and casual groups.</p>
+            <dl>
+              <div><dt>Hours</dt><dd>12:00 - 22:00</dd></div>
+              <div><dt>Service</dt><dd>Dine-in, takeaway, catering</dd></div>
+            </dl>
+            <a class="text-button" href="#reserve">Reserve Almere</a>
+          </article>
+          <article class="location-card">
+            <h3>Amstelveen</h3>
+            <p>A quick stop for biryani, South Indian dishes, snacks, and drinks.</p>
+            <dl>
+              <div><dt>Hours</dt><dd>12:00 - 22:00</dd></div>
+              <div><dt>Service</dt><dd>Dine-in and takeaway</dd></div>
+            </dl>
+            <a class="text-button" href="#reserve">Reserve Amstelveen</a>
+          </article>
+          <article class="location-card">
+            <h3>Leidschendam</h3>
+            <p>Fast Indian favorites near shopping, family plans, and evening visits.</p>
+            <dl>
+              <div><dt>Hours</dt><dd>12:00 - 22:00</dd></div>
+              <div><dt>Service</dt><dd>Dine-in and events</dd></div>
+            </dl>
+            <a class="text-button" href="#reserve">Reserve Leidschendam</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Questions, groups, or event plans?</h2>
+          <p>
+            Use the details below for branch questions, group visits, catering,
+            and private dining.
+          </p>
+        </div>
+        <div class="contact-panel">
+          <a href="mailto:info@bits-and-bites.nl">info@bits-and-bites.nl</a>
+          <a href="https://www.bits-and-bites.nl/" target="_blank" rel="noreferrer">Current live site</a>
+          <span>Open daily 12:00 - 22:00</span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand brand-footer" href="#home" aria-label="Bits & Bites home">
+        <img src="https://www.bits-and-bites.nl/assets/img/logo-scrollHeader.svg" alt="" width="59" height="38">
+        <span>Bits &amp; Bites</span>
+      </a>
+      <p>Indian fast dining across Almere, Amstelveen, and Leidschendam.</p>
+      <a class="text-button" href="#home">Back to top</a>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
