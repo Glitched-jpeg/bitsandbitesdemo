@@ -26,7 +26,7 @@ const menuItems = [
     diet: "Veg",
     spice: "Mild",
     price: "6.95",
-    image: "https://de34ejuyb01ct.cloudfront.net/products/44ac0aac61461116c32ab6fd7acb6dc2.webp",
+    image: "https://de34ejuyb01ct.cloudfront.net/products/2e42d400aed7f2e51bfb00b8f5ddf8e4.webp",
     description: "Crisp paneer fritters with chutney for a quick table snack."
   },
   {
@@ -36,7 +36,7 @@ const menuItems = [
     diet: "Non-veg",
     spice: "Hot",
     price: "7.95",
-    image: "https://de34ejuyb01ct.cloudfront.net/products/d491cc398c0e10138eac48c72483f8c8.webp",
+    image: "https://de34ejuyb01ct.cloudfront.net/products/8d3b24bcf198b70ee5c3857562031e6a.webp",
     description: "Spiced fried chicken with curry leaves, chili, and a sharp finish."
   },
   {
@@ -46,7 +46,7 @@ const menuItems = [
     diet: "Veg",
     spice: "Medium",
     price: "7.50",
-    image: "https://de34ejuyb01ct.cloudfront.net/products/a2d34eab42ae742ad2d882b130f9063b.webp",
+    image: "https://de34ejuyb01ct.cloudfront.net/products/e10e196ec6b7df28eb193cba61c46760.webp",
     description: "Crushed samosa, chickpeas, yogurt, chutneys, onions, and sev."
   },
   {
@@ -56,7 +56,7 @@ const menuItems = [
     diet: "Veg",
     spice: "Medium",
     price: "6.50",
-    image: "https://de34ejuyb01ct.cloudfront.net/products/7ba9e22d36fefe3fe77d1c534d4f8291.webp",
+    image: "https://de34ejuyb01ct.cloudfront.net/products/182fcb2f48c3a93358e2022b0290b6d6.webp",
     description: "Crisp puri shells with potato, chickpea, chutney, and spiced water."
   },
   {
@@ -66,7 +66,7 @@ const menuItems = [
     diet: "Non-veg",
     spice: "Medium",
     price: "13.95",
-    image: "https://www.bits-and-bites.nl/assets/img/ourSignature-biryani.png",
+    image: "https://de34ejuyb01ct.cloudfront.net/products/21ac8a43d3391052515dcbd37a770bd8.png",
     description: "Fragrant basmati rice layered with chicken, herbs, spices, and raita."
   },
   {
@@ -76,7 +76,7 @@ const menuItems = [
     diet: "Veg",
     spice: "Medium",
     price: "11.95",
-    image: "https://de34ejuyb01ct.cloudfront.net/products/e2ecaf90271be9504318d7c45fb14fe2.png",
+    image: "https://de34ejuyb01ct.cloudfront.net/products/4a1e3c155a9038d3f7700a1cc20ac116.png",
     description: "Basmati rice, mixed vegetables, warm spices, fried onion, and raita."
   },
   {
@@ -86,7 +86,7 @@ const menuItems = [
     diet: "Veg",
     spice: "Mild",
     price: "9.95",
-    image: "https://www.bits-and-bites.nl/assets/img/ourSignature-dosa.png",
+    image: "https://de34ejuyb01ct.cloudfront.net/products/c266d23f624ccdc10b5aa93a3a60931e.webp",
     description: "Crisp rice crepe filled with potato masala, chutney, and sambar."
   },
   {
@@ -96,7 +96,7 @@ const menuItems = [
     diet: "Veg",
     spice: "Mild",
     price: "7.95",
-    image: "https://de34ejuyb01ct.cloudfront.net/products/7b4f5a01db390c97f2ce919afbd0ebe3.webp",
+    image: "https://de34ejuyb01ct.cloudfront.net/products/047bb9fc54ab006068a3ec3cfc32a39e.webp",
     description: "Soft steamed idli with lentil sambar and coconut chutney."
   },
   {
@@ -116,7 +116,7 @@ const menuItems = [
     diet: "Non-veg",
     spice: "Mild",
     price: "14.50",
-    image: "https://de34ejuyb01ct.cloudfront.net/products/e5beecedf62df25b6f15fd4c45694f60.webp",
+    image: "https://de34ejuyb01ct.cloudfront.net/products/f4d7773f37905ddcd45ee7dfaade02cb.webp",
     description: "Creamy tomato curry with chicken, fenugreek, and warming spices."
   },
   {
@@ -126,7 +126,7 @@ const menuItems = [
     diet: "Veg",
     spice: "Medium",
     price: "9.50",
-    image: "https://de34ejuyb01ct.cloudfront.net/products/681011021452c05b8408ebf652215672.webp",
+    image: "https://de34ejuyb01ct.cloudfront.net/products/cd893cfc95dd3f259fec9bf96d3b00c8.webp",
     description: "Indo-Chinese noodles tossed with vegetables, soy, and garlic."
   },
   {
@@ -136,7 +136,7 @@ const menuItems = [
     diet: "Veg",
     spice: "Sweet",
     price: "4.95",
-    image: "https://de34ejuyb01ct.cloudfront.net/products/8d3b24bcf198b70ee5c3857562031e6a.webp",
+    image: "https://de34ejuyb01ct.cloudfront.net/products/aecd7aec8b984bd206744f1d0485b67b.webp",
     description: "Warm milk dumplings soaked in cardamom syrup."
   },
   {
@@ -146,7 +146,7 @@ const menuItems = [
     diet: "Veg",
     spice: "Sweet",
     price: "4.50",
-    image: "https://www.bits-and-bites.nl/assets/img/drinks.jpg",
+    image: "https://de34ejuyb01ct.cloudfront.net/products/522c6f3d340b8b00a4021f9d7fb7e6cb.png",
     description: "Creamy yogurt drink blended with mango."
   },
   {
@@ -156,7 +156,7 @@ const menuItems = [
     diet: "Veg",
     spice: "Warm",
     price: "3.50",
-    image: "https://www.bits-and-bites.nl/assets/img/about-2.png",
+    image: "https://www.bits-and-bites.nl/assets/img/drinks.jpg",
     description: "Tea brewed with milk, ginger, cardamom, and masala spices."
   }
 ];
